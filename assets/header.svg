@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 220" width="100%" role="img" aria-label="Sriram Yatham — ECE Student, AI Agent Builder, Video & Motion Creator">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b1020"/>
+      <stop offset="50%" stop-color="#111936"/>
+      <stop offset="100%" stop-color="#0d1b2a"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="50%" stop-color="#818cf8"/>
+      <stop offset="100%" stop-color="#34d399"/>
+    </linearGradient>
+    <linearGradient id="shine" x1="-100%" y1="0%" x2="200%" y2="0%">
+      <stop offset="0%" stop-color="#e2e8f0"/>
+      <stop offset="45%" stop-color="#ffffff"/>
+      <stop offset="50%" stop-color="#7dd3fc"/>
+      <stop offset="55%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#e2e8f0"/>
+      <animateTransform attributeName="gradientTransform" type="translate" from="-0.8 0" to="0.8 0" dur="5s" repeatCount="indefinite"/>
+    </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#94a3b8" stroke-opacity="0.06" stroke-width="1"/>
+    </pattern>
+    <filter id="glow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="16" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <style>
+    .title {
+      font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Ubuntu, sans-serif;
+      font-size: 46px;
+      font-weight: 800;
+      letter-spacing: -0.5px;
+      animation: fadeUp 0.9s ease-out both;
+    }
+    .subtitle {
+      font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Ubuntu, sans-serif;
+      font-size: 18px;
+      font-weight: 500;
+      fill: #cbd5e1;
+      animation: fadeUp 1.1s ease-out both;
+    }
+    .pill-text {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: 12px;
+      font-weight: 600;
+      fill: #e0f2fe;
+    }
+    .orb {
+      animation: float 7s ease-in-out infinite;
+    }
+    .orb2 {
+      animation: float 9s ease-in-out infinite reverse;
+    }
+    .pulse-dot {
+      animation: pulse 2.2s ease-in-out infinite;
+    }
+    @keyframes fadeUp {
+      from { opacity: 0; transform: translateY(10px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    @keyframes float {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(-8px); }
+    }
+    @keyframes pulse {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0.35; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .title, .subtitle, .orb, .orb2, .pulse-dot { animation: none !important; }
+    }
+  </style>
+
+  <rect x="2" y="2" width="996" height="216" rx="18" fill="url(#bg)" stroke="url(#accent)" stroke-width="2" stroke-opacity="0.65"/>
+  <rect x="2" y="2" width="996" height="216" rx="18" fill="url(#grid)"/>
+
+  <circle class="orb" cx="840" cy="60" r="68" fill="#38bdf8" fill-opacity="0.11" filter="url(#glow)"/>
+  <circle class="orb2" cx="920" cy="170" r="54" fill="#818cf8" fill-opacity="0.13" filter="url(#glow)"/>
+  <circle class="orb" cx="130" cy="195" r="46" fill="#34d399" fill-opacity="0.08" filter="url(#glow)"/>
+
+  <g transform="translate(54, 42)">
+    <rect x="0" y="0" width="236" height="26" rx="13" fill="#1e293b" stroke="#38bdf8" stroke-opacity="0.45"/>
+    <circle class="pulse-dot" cx="15" cy="13" r="4.5" fill="#34d399"/>
+    <text x="28" y="17" class="pill-text">OPEN TO WORK &amp; COLLAB</text>
+  </g>
+
+  <text x="54" y="128" class="title" fill="url(#shine)">Sriram Yatham</text>
+  <text x="54" y="162" class="subtitle">ECE Student · AI Agent Workflows · Rust/ML · Motion Graphics</text>
+
+  <rect x="54" y="182" width="160" height="4" rx="2" fill="url(#accent)"/>
+</svg>

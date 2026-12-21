@@ -1,64 +1,88 @@
-<h1 align="center">Hi, I'm Sriram 👋</h1>
-
 <p align="center">
-  <b>AI Video Editor · Vibe Coder · AI Agent Workflow Builder</b><br>
-  B.Tech ECE student from Andhra Pradesh, India 🇮🇳
+  <img src="./assets/header.svg" width="100%" alt="Sriram Yatham — ECE Student, AI Agent Builder, Video & Motion Creator" />
 </p>
 
 <p align="center">
-  <a href="https://matrixmotion.studio">🌐 matrixmotion.studio</a>
+  <a href="https://git.io/typing-svg">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&pause=1200&color=38BDF8&center=true&vCenter=true&width=680&lines=Building+autonomous+AI+agent+workflows+%26+open-source+tools;Training+Rust%2FBurn+ML+models+%26+pure-code+SVG+pipelines;Crafting+motion+graphics+in+English+%26+Telugu+%F0%9F%8E%AC;B.Tech+ECE+student+%E2%80%A2+Andhra+Pradesh%2C+India+%F0%9F%87%AE%F0%9F%87%B3" alt="Typing SVG" />
+  </a>
 </p>
 
----
+<p align="center">
+  <a href="https://www.kaggle.com/sriramyatham"><img src="https://img.shields.io/badge/Kaggle-sriramyatham-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white" alt="Kaggle" /></a>
+  <a href="https://orcid.org/0009-0004-7663-973X"><img src="https://img.shields.io/badge/ORCID-0009--0004--7663--973X-A6CE39?style=for-the-badge&logo=orcid&logoColor=white" alt="ORCID" /></a>
+  <a href="mailto:sriramyatham8@gmail.com"><img src="https://img.shields.io/badge/Email-Contact_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <img src="https://komarev.com/ghpvc/?username=yathamsriram243-blip&color=0ea5e9&style=for-the-badge&label=VIEWS" alt="Profile Views" />
+</p>
 
-## 🚀 About Me
+<details open>
+  <summary><b>🚀 About Me &amp; Current Focus</b></summary>
 
-I combine video post-production, AI video generation, code-driven motion graphics, and AI agent workflows. I run two short-form content brands in **English** and **Telugu**, take on freelance editing work, and build with LLM APIs, MCP, and multi-agent setups.
+I combine **AI agent engineering**, **open-source tooling**, **code-driven motion graphics**, and **video post-production**. I run short-form content brands in **English** and **Telugu**, experiment with Rust/Burn ML and LLM orchestration, and study **B.Tech ECE** in Andhra Pradesh, India.
 
-🔭 Looking for **AI video, AI automation, or AI/ML internship** roles.
+- 🤖 Exploring multi-agent review workflows, MCP tooling, and spec-driven development
+- 🧠 Training **Potato**, a custom Rust (`tracel-ai/burn`) decoder-only Transformer on Kaggle T4 GPUs
+- 🔭 Open to **AI/ML, AI Automation, and AI Video** internships &amp; open-source collaborations
 
-## 🎬 What I Run
+</details>
 
-- **matrixmotion.studio**: educational motion graphics reels on AI tools, video-editing workflows, and creator monetization
-- **paper_.flight**: Telugu documentary reels on Indian brand and cultural history (Hindustan Ambassador, Bajaj Chetak, NEET-UG 2024 paper leak)
-- **Freelance**: short-form editing for paid clipping campaigns
+<details open>
+  <summary><b>📦 Featured Repositories &amp; Builds</b></summary>
 
-## 🛠️ Skills
+| Project | Stack / Domain | What it is |
+| :--- | :--- | :--- |
+| **[egm-universal-agent](https://github.com/yathamsriram243-blip/egm-universal-agent)** | Python · AI Agents | Universal Elephant–Goldfish Model skills, slash commands, and review subagents with cross-agent adapters |
+| **[antigravity-cli](https://github.com/yathamsriram243-blip/antigravity-cli)** | CLI · Agent Harness | Brings reasoning, execution, and orchestration directly into the terminal |
+| **[elephant-goldfish-model](https://github.com/yathamsriram243-blip/elephant-goldfish-model)** | Python · Spec-Driven | Open-source method and skill set for spec-driven development with LLMs |
+| **[StykAnimate-App](https://github.com/yathamsriram243-blip/StykAnimate-App)** | JS · Animation | Free, open-source stick-figure animation app (Windows, Linux, Browser) |
+| **[openpay](https://github.com/yathamsriram243-blip/openpay)** | Open Source | Minimalist, self-hosted open payment host |
+| **Potato (Kaggle)** | Rust · Burn · CUDA | ~45.4M-param Transformer for unified SVG/CSS/C-DCT audio generation |
+| **MSMEInsure 🏆** | Kafka · PostgreSQL · IoT | Parametric insurance for Indian MSMEs (hackathon finalist) |
+| **SecureVoicePay 🏆** | Voice Biometrics · NLP | Voice biometric payments with intent recognition (hackathon finalist) |
 
-**Editing & Motion**
-![Premiere Pro](https://img.shields.io/badge/Premiere_Pro-9999FF?style=for-the-badge&logo=adobepremierepro&logoColor=white)
-![After Effects](https://img.shields.io/badge/After_Effects-9999FF?style=for-the-badge&logo=adobeaftereffects&logoColor=white)
-![Remotion](https://img.shields.io/badge/Remotion-0B84F3?style=for-the-badge&logoColor=white)
+</details>
 
-**AI Video & Content**
-Google Flow (Veo/Imagen) · Higgsfield · Seedance · Kling · ElevenLabs
+<details>
+  <summary><b>🎬 Creative Brands &amp; Video Production</b></summary>
 
-**Vibe Coding & Agents**
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+- **matrixmotion.studio** — educational motion-graphics reels on AI tools, video-editing workflows, and creator monetization
+- **paper_.flight** — Telugu documentary reels on Indian brand and cultural history
+- **Freelance** — short-form editing for paid clipping campaigns (Premiere Pro, After Effects, Remotion, Veo/Imagen, Kling, ElevenLabs)
 
-Cursor · Claude Code · v0.dev · Bolt.new · MCP · Ollama
+</details>
 
-**Engineering Base**
-Python · JavaScript · C · Kafka · PostgreSQL · REST APIs · WebSockets · Arduino · ArduPilot · IoT
+<details>
+  <summary><b>🛠️ Interactive Tech Stack</b></summary>
 
-## 📦 Projects
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=py,rust,js,ts,react,nodejs,git,github,postgres,kafka,arduino,vscode&perline=6" alt="Tech Stack Icons" />
+</p>
 
-| Project | What it is |
-|---|---|
-| **Multi-Agent Squad** | 14-bot squad on Hermes with custom personas and multiple API provider lanes |
-| **MSMEInsure** 🏆 | Parametric insurance for Indian MSMEs (IoT claims, Kafka, PostgreSQL), hackathon finalist |
-| **SecureVoicePay** 🏆 | Voice biometric payments with NLP intent recognition, hackathon finalist |
-| **AgroScan** | Autonomous crop-spraying drone on ArduPilot |
-| **Copy-Trading Bot** | Live crypto copy-trading bot (Node.js, CCXT, WebSockets) |
-| **nanobanna pro** | Draggable multi-window desktop-style UI components |
+- **AI &amp; Agents:** Google Gemini API · MCP · Cursor · OpenCode · Ollama · Kaggle T4 GPUs
+- **Engineering:** Python · Rust (`burn`) · JavaScript/TypeScript · C# · PostgreSQL · Kafka · REST/WebSockets · IoT &amp; ArduPilot
+- **Video &amp; Motion:** Premiere Pro · After Effects · Remotion · Google Flow (Veo/Imagen) · Higgsfield · Seedance · Kling · ElevenLabs
 
-## 📫 Connect With Me
+</details>
 
-- 📧 sriramyatham8@gmail.com
-- 🌐 [matrixmotion.studio](https://matrixmotion.studio)
+## 📊 GitHub Activity
 
----
+<p align="center">
+  <img src="./profile/stats.svg" width="49%" alt="GitHub Stats" />
+  <img src="./profile/top-langs.svg" width="45%" alt="Top Languages" />
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=yathamsriram243-blip&theme=transparent&hide_border=true&ring=38BDF8&fire=34D399&currStreakLabel=38BDF8&sideLabels=94A3B8&dates=94A3B8" alt="GitHub Streak Stats" />
+</p>
+
+## 🐍 Contribution Snake
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/yathamsriram243-blip/yathamsriram243-blip/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/yathamsriram243-blip/yathamsriram243-blip/output/github-contribution-grid-snake.svg" />
+    <img alt="GitHub contribution grid snake animation" src="https://raw.githubusercontent.com/yathamsriram243-blip/yathamsriram243-blip/output/github-contribution-grid-snake.svg" width="100%" />
+  </picture>
+</p>
 
 <p align="center">⚡ Always building, always editing.</p>
